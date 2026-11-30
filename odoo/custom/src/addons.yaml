@@ -89,6 +89,7 @@ ibatix:
   - ibatix_achat_devis
   - ibatix_design_achat
   - ibatix_design_contact
+  - ibatix_design_contact_whatsapp
   - ibatix_leads_pub
   - ibatix_report_chromium
   - ibatix_rh_roles
