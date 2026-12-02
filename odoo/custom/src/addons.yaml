@@ -50,6 +50,7 @@ ibatix:
   - ibatix_dpe
   - ibatix_crm
   - ibatix_sign
+  - ibatix_sous_traitance
   - ibatix_einvoice
   - ibatix_bien
   - ibatix_abonnement
